@@ -1,0 +1,7 @@
+:root { color-scheme: light; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #f7f8fa; color: #1b2430; }
+main { max-width: 760px; margin: 0 auto; padding: 72px 32px; }
+h1 { font-size: 44px; margin: 0 0 12px; }
+p { font-size: 20px; line-height: 1.5; margin: 8px 0; }
+code { font-size: 18px; background: #e9edf2; padding: 2px 8px; border-radius: 6px; }
+.card { margin-top: 28px; padding: 24px 28px; background: #fff; border: 1px solid #dde3ea; border-radius: 14px; }
