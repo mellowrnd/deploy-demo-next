@@ -1,7 +1,7 @@
 // Rendered on the server for every visit, so the time below is the server's.
 export const dynamic = "force-dynamic";
 
-const VERSION = "1.0.0";
+const VERSION = "1.1.0";
 
 export default function Home() {
   return (
